@@ -13,14 +13,14 @@ class SpaceAge {
   };
 
   /// Calculates the age on a given planet rounded to 2 decimal places.
-  double age({required String planet, required int seconds}) {
+  double age({required String planet, required int second}) {
     final orbitalPeriod = _orbitalPeriods[planet];
     if (orbitalPeriod == null) {
       throw ArgumentError('Invalid planet: $planet');
     }
 
     final planetYearInSeconds = _earthYearInSeconds * orbitalPeriod;
-    final age = seconds / planetYearInSeconds;
+    final age = second / planetYearInSeconds;
 
     // Rounds to 2 decimal places as typical for Exercism test runners
     return double.parse(age.toStringAsFixed(2));
