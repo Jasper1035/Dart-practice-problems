@@ -8,8 +8,8 @@ class SpaceAge {
     'Mars': 1.8808158,
     'Jupiter': 11.862615,
     'Saturn': 29.447498,
-    'Uranus': 84.016846,
-    'Neptune': 164.79131,
+    'Uranus': 84.016845,
+    'Neptune': 164.79132,
   };
 
   /// Calculates the age on a given planet rounded to 2 decimal places.
