@@ -2,7 +2,7 @@ class SpaceAge {
   static const int _earthYearInSeconds = 31557600;
 
   static const Map<String, double> _orbitalPeriods = {
-    'Mercury': 0.2408467,
+    'Mercury': 0.2408466,
     'Venus': 0.61519726,
     'Earth': 1.0,
     'Mars': 1.8808158,
