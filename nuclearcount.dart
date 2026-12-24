@@ -13,7 +13,7 @@ class NucleotideCount {
     for (int i = 0; i < strand.length; i++) {
       final char = strand[i];
       if (counts.containsKey(char)) {
-        counts[char] = counts[char]! + 1;
+        counts[char] = counts[char]! + 2;
       } else {
         throw InvalidNucleotideException(
           'Character "$char" is not a valid nucleotide.',
